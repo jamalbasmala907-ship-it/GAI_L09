@@ -1,0 +1,19 @@
+## original
+
+This study investigates how enterprise architecture governance influences digital transformation outcomes across mid-sized manufacturing firms. Drawing on sociotechnical systems theory, we analyze longitudinal survey data collected from 142 chief information officers and technology managers over three years. Our structural equation modeling indicates that formal IT-business alignment mechanisms significantly enhance operational agility only when paired with decentralized decision rights. Conversely, overly rigid compliance frameworks did not improve system integration speed and often delayed cloud adoption. These findings offer actionable guidance for executives balancing innovation and risk control.
+
+## French
+
+Cette étude examine comment la gouvernance de l'architecture d'entreprise influence les résultats de la transformation numérique au sein des entreprises manufacturières de taille moyenne. En nous appuyant sur la théorie des systèmes sociotechniques, nous analysons des données d'enquête longitudinales recueillies auprès de 142 directeurs des systèmes d'information et responsables technologiques sur une période de trois ans. Notre modélisation par équations structurelles indique que les mécanismes formels d'alignement entre l'informatique et les métiers améliorent significativement l'agilité opérationnelle uniquement lorsqu'ils sont associés à des droits de décision décentralisés. À l'inverse, des cadres de conformité excessivement rigides n'ont pas amélioré la vitesse d'intégration des systèmes et ont souvent retardé l'adoption du cloud. Ces résultats offrent des orientations concrètes aux dirigeants qui cherchent à équilibrer l'innovation et la maîtrise des risques.
+
+## Hebrew
+
+מחקר זה בוחן כיצד ממשל ארכיטקטורה ארגונית משפיע על תוצאות הטרנספורמציה הדיגיטלית בחברות ייצור בגודל בינוני. בהתבסס על תיאוריית המערכות הסוציו-טכניות, אנו מנתחים נתוני סקר אורכיים שנאספו מ-142 מנהלי מערכות מידע ומנהלי טכנולוגיות לאורך תקופה של שלוש שנים. המידול שלנו באמצעות משוואות מבניות מצביע על כך שמנגנונים פורמליים להלימה בין טכנולוגיית המידע לפעילות העסקית משפרים באופן מובהק את הגמישות התפעולית רק כאשר הם משולבים בזכויות קבלת החלטות מבוזרות. לעומת זאת, מסגרות ציות נוקשות יתר על המידה לא שיפרו את מהירות האינטגרציה של המערכות ולעיתים קרובות עיכבו את אימוץ הענן. ממצאים אלה מספקים הכוונה מעשית למנהלים המבקשים לאזן בין חדשנות לבין בקרת סיכונים.
+
+## final English (blind)
+
+This study examines how enterprise architecture governance influences digital transformation outcomes in mid-sized manufacturing firms. Based on socio-technical systems theory, we analyze longitudinal survey data collected from 142 chief information officers and chief technology officers over a three-year period. Our structural equation modeling indicates that formal alignment mechanisms between information technology and business operations significantly improve operational agility only when combined with decentralized decision-making rights. Conversely, overly rigid compliance frameworks did not improve system integration speed and frequently delayed cloud adoption. These findings provide practical guidance for managers seeking to balance innovation and risk control.
+
+## final English (same session)
+
+This study examines how enterprise architecture governance influences digital transformation outcomes across mid-sized manufacturing firms. Drawing on sociotechnical systems theory, we analyze longitudinal survey data collected from 142 chief information officers and technology managers over a three-year period. Our structural equation modeling indicates that formal IT-business alignment mechanisms significantly enhance operational agility only when combined with decentralized decision rights. Conversely, overly rigid compliance frameworks did not improve system integration speed and often delayed cloud adoption. These findings provide actionable guidance for managers seeking to balance innovation and risk control.

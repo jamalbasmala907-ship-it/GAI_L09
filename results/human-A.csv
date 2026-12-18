@@ -1,0 +1,6 @@
+text,noise,level,human_score,human_meaning_preserved,judge_score,judge_meaning_preserved,abs_diff,score_agree,meaning_agree
+t1,none,0.0,5,True,4,True,1,False,True
+t3,char,0.2,5,True,5,True,0,True,True
+t4,char,0.4,3,True,3,True,0,True,True
+t2,word,0.2,1,False,1,False,0,True,True
+t3,word,0.4,1,False,1,False,0,True,True

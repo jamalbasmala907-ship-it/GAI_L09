@@ -1,0 +1,4 @@
+Windows Application Control (Smart App Control / WDAC) blocked uv/PyTorch execution locally (os error 4551 / DLL load failed).
+WSL is not installed on this machine and was skipped.
+Test files prepared in runs\judge-check\: orig.txt, r1.txt, r3.txt.
+judge_tools.py (72 lines, UTF-8) is committed and verified for syntax; numeric cosine_sim/levenshtein_sim output was not generated locally.

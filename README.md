@@ -59,13 +59,14 @@ L09/
 │   ├── noise-A.png
 │   └── noise-B.png
 ├── screenshots/
-│   ├── noise-t4-demo.png.png
+│   ├── noise-t4-demo.png
 │   └── noise-t4-demo.txt
 ├── noise.py
 ├── judge_tools.py
 ├── loop_helpers.py
 ├── run_loop.py
 ├── plot.py
+├── PRD.md
 └── README.md
 ```
 
@@ -74,7 +75,7 @@ L09/
 ## Visual Artifacts
 
 ### Noise Injection Demo (`texts/t4.txt`, `seed=42`)
-![Noise Demo on t4.txt](screenshots/noise-t4-demo.png.png)
+![Noise Demo on t4.txt](screenshots/noise-t4-demo.png)
 
 ### Noise Robustness — Version A vs. Version B
 ![Version A Noise Robustness](results/noise-A.png)

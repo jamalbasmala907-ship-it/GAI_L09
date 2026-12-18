@@ -312,14 +312,19 @@ def draw_chart(series: dict[str, dict[str, list[tuple[int, float]]]], out_path: 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Plot translation noise sensitivity chart.")
-    parser.add_argument("--input", type=Path, default=Path("results/A.csv"))
-    parser.add_argument("--output", type=Path, default=Path("results/noise-A.png"))
-    parser.add_argument("--title", default="Noise Robustness - Version A (Mean over t1-t4)")
+    parser.add_argument("--version", choices=("A", "B"), default="A")
+    parser.add_argument("--input", type=Path, default=None)
+    parser.add_argument("--output", type=Path, default=None)
+    parser.add_argument("--title", default=None)
     args = parser.parse_args()
 
-    series = load_series(args.input)
-    draw_chart(series, args.output, args.title)
-    print(f"Wrote {args.output}")
+    in_path = args.input or Path("results") / f"{args.version}.csv"
+    out_path = args.output or Path("results") / f"noise-{args.version}.png"
+    title = args.title or f"Noise Robustness - Version {args.version} (Mean over t1-t4)"
+
+    series = load_series(in_path)
+    draw_chart(series, out_path, title)
+    print(f"Wrote {out_path}")
     for panel in ("char", "word"):
         print(f"  {panel}: {series[panel]}")
 
